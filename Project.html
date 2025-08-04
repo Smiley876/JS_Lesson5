@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Lesson 5 Project</title>
+</head>
+
+<body>
+    <h1>Object Data Structure and Array</h1>
+
+    <script>
+        // Define an object to hold student data
+        const student = {
+            name: "Riya",
+            age: '12',
+            grade: '7',
+            fav_sport:'Basketball',
+        };
+        // Add an array to hold fav color
+       let color= ['Red', 'Blue', 'Green'];
+
+       //print properties pf object
+       document.write("Student name is: " + student.name + "<br>"
+       , "Student favourite sport is: " + student.fav_sport 
+       );
+        
+       //print array
+       document.write("Before popping the colore are: " + color.join(", ") );
+
+       //acessing array elements
+       document.write(" The first color is: " + color[0]);
+
+       color.pop(); // Remove the last color from the array
+       document.write("<br>After popping the last color, the colors are: " + color.join(", "));
+    </script>
+</body>
+</html>

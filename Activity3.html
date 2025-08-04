@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Lesson5: Activity 3</title>
+ </head>
+
+ <body>
+    <h1>JS Functions</h1>
+    <h2>Do a calculation and then display the results</h2>
+    <p id="results"></p>
+
+    <script>
+        // Function to calculate the sum of two numbers
+        function calculateSum(a, b) {
+            return a + b;
+        }
+        function average(a, b) {
+            return (a + b) / 2;
+        }
+        let result = average(10, 20);
+        // Call the function with two numbers
+
+        //display the result in the HTML
+        document.getElementById("results").innerHTML = result; 
+            
+       
+    </script>
+ </body>
+</html>
